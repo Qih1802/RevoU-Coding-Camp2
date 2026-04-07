@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rumah Indonesia — Find Your Home</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style type="text/tailwindcss">
+        @keyframes fadeUp {
+            from { opacity: 0; transform: translateY(24px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .fade-up { animation: fadeUp 0.7s ease forwards; }
+    </style>
+</head>
+<body class="bg-stone-50 text-stone-800 font-sans">
+
+    <!-- Navbar -->
+    <nav class="sticky top-0 z-50 bg-white/80 backdrop-blur-md border-b border-stone-100">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+            <div class="flex items-center gap-2">
+                <span class="text-2xl">🏡</span>
+                <span class="text-lg font-bold text-stone-800 tracking-tight">Rumah<span class="text-emerald-600">ID</span></span>
+            </div>
+            <ul class="hidden md:flex items-center gap-8 text-sm text-stone-500">
+                <li><a href="#listings" class="hover:text-stone-800 transition-colors">Listings</a></li>
+                <li><a href="#regions" class="hover:text-stone-800 transition-colors">Regions</a></li>
+                <li><a href="#types" class="hover:text-stone-800 transition-colors">Types</a></li>
+            </ul>
+            <button class="bg-emerald-600 hover:bg-emerald-500 text-white text-sm font-semibold px-5 py-2 rounded-full transition-colors">
+                + Post Listing
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="relative bg-gradient-to-br from-emerald-50 via-stone-50 to-amber-50 py-24 px-6 overflow-hidden">
+        <div class="absolute top-10 right-10 text-[120px] opacity-10 select-none">🌴</div>
+        <div class="absolute bottom-0 left-0 text-[100px] opacity-10 select-none">🌿</div>
+        <div class="max-w-3xl mx-auto text-center fade-up">
+            <span class="inline-block bg-emerald-100 text-emerald-700 text-xs font-bold tracking-widest uppercase px-3 py-1 rounded-full mb-4">
+                🇮🇩 Indonesia Real Estate
+            </span>
+            <h1 class="text-5xl md:text-6xl font-black text-stone-800 leading-tight mb-4">
+                Find Your Perfect <br>
+                <span class="text-emerald-600">Indonesian Home</span>
+            </h1>
+            <p class="text-stone-500 text-lg mb-8 max-w-xl mx-auto">
+                From Bali villas to Jakarta apartments — discover homes across the archipelago at your own pace.
+            </p>
+            <!-- Search bar -->
+            <div class="flex flex-col sm:flex-row gap-3 max-w-xl mx-auto">
+                <input
+                    type="text"
+                    placeholder="Search city, area, or type..."
+                    class="flex-1 bg-white border border-stone-200 rounded-full px-5 py-3 text-sm text-stone-700 placeholder-stone-400 outline-none focus:ring-2 focus:ring-emerald-300 shadow-sm"
+                />
+                <button class="bg-emerald-600 hover:bg-emerald-500 text-white font-semibold px-6 py-3 rounded-full text-sm transition-colors shadow-sm">
+                    Search 🔍
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats -->
+    <section class="bg-white border-y border-stone-100 py-8 px-6">
+        <div class="max-w-4xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+            <div>
+                <p class="text-3xl font-black text-emerald-600">12,400+</p>
+                <p class="text-stone-500 text-sm mt-1">Active Listings</p>
+            </div>
+            <div>
+                <p class="text-3xl font-black text-emerald-600">34</p>
+                <p class="text-stone-500 text-sm mt-1">Provinces Covered</p>
+            </div>
+            <div>
+                <p class="text-3xl font-black text-emerald-600">8,200+</p>
+                <p class="text-stone-500 text-sm mt-1">Happy Families</p>
+            </div>
+            <div>
+                <p class="text-3xl font-black text-emerald-600">4.9 ⭐</p>
+                <p class="text-stone-500 text-sm mt-1">Average Rating</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Listings -->
+    <section id="listings" class="py-20 px-6">
+        <div class="max-w-6xl mx-auto">
+            <div class="flex items-end justify-between mb-10">
+                <div>
+                    <p class="text-emerald-600 text-xs font-bold tracking-widest uppercase mb-1">Featured</p>
+                    <h2 class="text-3xl font-black text-stone-800">Popular Listings</h2>
+                </div>
+                <a href="#" class="text-sm text-emerald-600 hover:underline">View all →</a>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-6">
+
+                <!-- Card 1 -->
+                <div class="bg-white rounded-2xl border border-stone-100 shadow-sm hover:shadow-md transition-shadow overflow-hidden group cursor-pointer">
+                    <div class="bg-gradient-to-br from-emerald-100 to-teal-100 h-44 flex items-center justify-center text-7xl group-hover:scale-105 transition-transform duration-300">
+                        🏖️
+                    </div>
+                    <div class="p-5">
+                        <div class="flex items-center justify-between mb-1">
+                            <span class="text-xs bg-amber-100 text-amber-700 font-semibold px-2 py-0.5 rounded-full">Villa</span>
+                            <span class="text-xs text-stone-400">Bali</span>
+                        </div>
+                        <h3 class="font-bold text-stone-800 mt-2 text-lg">Tropical Villa Seminyak</h3>
+                        <p class="text-stone-500 text-sm mt-1">Jl. Sunset Road, Seminyak, Badung</p>
+                        <div class="flex gap-4 mt-3 text-xs text-stone-500">
+                            <span>🛏 4 Beds</span>
+                            <span>🚿 3 Baths</span>
+                            <span>📐 320 m²</span>
+                        </div>
+                        <div class="flex items-center justify-between mt-4 pt-4 border-t border-stone-100">
+                            <p class="text-emerald-700 font-black text-lg">Rp 8,5 M<span class="text-stone-400 font-normal text-xs">/bulan</span></p>
+                            <button class="text-xs bg-emerald-50 hover:bg-emerald-100 text-emerald-700 font-semibold px-3 py-1.5 rounded-full transition-colors">Details</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="bg-white rounded-2xl border border-stone-100 shadow-sm hover:shadow-md transition-shadow overflow-hidden group cursor-pointer">
+                    <div class="bg-gradient-to-br from-sky-100 to-blue-100 h-44 flex items-center justify-center text-7xl group-hover:scale-105 transition-transform duration-300">
+                        🏙️
+                    </div>
+                    <div class="p-5">
+                        <div class="flex items-center justify-between mb-1">
+                            <span class="text-xs bg-sky-100 text-sky-700 font-semibold px-2 py-0.5 rounded-full">Apartment</span>
+                            <span class="text-xs text-stone-400">Jakarta</span>
+                        </div>
+                        <h3 class="font-bold text-stone-800 mt-2 text-lg">Apartemen Sudirman Park</h3>
+                        <p class="text-stone-500 text-sm mt-1">Jl. K.H. Mas Mansyur, Tanah Abang</p>
+                        <div class="flex gap-4 mt-3 text-xs text-stone-500">
+                            <span>🛏 2 Beds</span>
+                            <span>🚿 2 Baths</span>
+                            <span>📐 85 m²</span>
+                        </div>
+                        <div class="flex items-center justify-between mt-4 pt-4 border-t border-stone-100">
+                            <p class="text-emerald-700 font-black text-lg">Rp 12 M<span class="text-stone-400 font-normal text-xs">/bulan</span></p>
+                            <button class="text-xs bg-emerald-50 hover:bg-emerald-100 text-emerald-700 font-semibold px-3 py-1.5 rounded-full transition-colors">Details</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="bg-white rounded-2xl border border-stone-100 shadow-sm hover:shadow-md transition-shadow overflow-hidden group cursor-pointer">
+                    <div class="bg-gradient-to-br from-amber-100 to-orange-100 h-44 flex items-center justify-center text-7xl group-hover:scale-105 transition-transform duration-300">
+                        🏡
+                    </div>
+                    <div class="p-5">
+                        <div class="flex items-center justify-between mb-1">
+                            <span class="text-xs bg-orange-100 text-orange-700 font-semibold px-2 py-0.5 rounded-full">Rumah</span>
+                            <span class="text-xs text-stone-400">Yogyakarta</span>
+                        </div>
+                        <h3 class="font-bold text-stone-800 mt-2 text-lg">Rumah Joglo Kotagede</h3>
+                        <p class="text-stone-500 text-sm mt-1">Jl. Kemasan, Kotagede, Yogyakarta</p>
+                        <div class="flex gap-4 mt-3 text-xs text-stone-500">
+                            <span>🛏 3 Beds</span>
+                            <span>🚿 2 Baths</span>
+                            <span>📐 200 m²</span>
+                        </div>
+                        <div class="flex items-center justify-between mt-4 pt-4 border-t border-stone-100">
+                            <p class="text-emerald-700 font-black text-lg">Rp 3,2 M<span class="text-stone-400 font-normal text-xs">/bulan</span></p>
+                            <button class="text-xs bg-emerald-50 hover:bg-emerald-100 text-emerald-700 font-semibold px-3 py-1.5 rounded-full transition-colors">Details</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="bg-white rounded-2xl border border-stone-100 shadow-sm hover:shadow-md transition-shadow overflow-hidden group cursor-pointer">
+                    <div class="bg-gradient-to-br from-violet-100 to-purple-100 h-44 flex items-center justify-center text-7xl group-hover:scale-105 transition-transform duration-300">
+                        🌆
+                    </div>
+                    <div class="p-5">
+                        <div class="flex items-center justify-between mb-1">
+                            <span class="text-xs bg-violet-100 text-violet-700 font-semibold px-2 py-0.5 rounded-full">Apartment</span>
+                            <span class="text-xs text-stone-400">Surabaya</span>
+                        </div>
+                        <h3 class="font-bold text-stone-800 mt-2 text-lg">Ciputra World Residence</h3>
+                        <p class="text-stone-500 text-sm mt-1">Jl. Mayjen Sungkono, Dukuh Pakis</p>
+                        <div class="flex gap-4 mt-3 text-xs text-stone-500">
+                            <span>🛏 3 Beds</span>
+                            <span>🚿 2 Baths</span>
+                            <span>📐 110 m²</span>
+                        </div>
+                        <div class="flex items-center justify-between mt-4 pt-4 border-t border-stone-100">
+                            <p class="text-emerald-700 font-black text-lg">Rp 7 M<span class="text-stone-400 font-normal text-xs">/bulan</span></p>
+                            <button class="text-xs bg-emerald-50 hover:bg-emerald-100 text-emerald-700 font-semibold px-3 py-1.5 rounded-full transition-colors">Details</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="bg-white rounded-2xl border border-stone-100 shadow-sm hover:shadow-md transition-shadow overflow-hidden group cursor-pointer">
+                    <div class="bg-gradient-to-br from-green-100 to-lime-100 h-44 flex items-center justify-center text-7xl group-hover:scale-105 transition-transform duration-300">
+                        🌾
+                    </div>
+                    <div class="p-5">
+                        <div class="flex items-center justify-between mb-1">
+                            <span class="text-xs bg-green-100 text-green-700 font-semibold px-2 py-0.5 rounded-full">Rumah</span>
+                            <span class="text-xs text-stone-400">Bandung</span>
+                        </div>
+                        <h3 class="font-bold text-stone-800 mt-2 text-lg">Rumah Dago Pakar View</h3>
+                        <p class="text-stone-500 text-sm mt-1">Jl. Dago Pakar Raya, Cimenyan</p>
+                        <div class="flex gap-4 mt-3 text-xs text-stone-500">
+                            <span>🛏 4 Beds</span>
+                            <span>🚿 3 Baths</span>
+                            <span>📐 280 m²</span>
+                        </div>
+                        <div class="flex items-center justify-between mt-4 pt-4 border-t border-stone-100">
+                            <p class="text-emerald-700 font-black text-lg">Rp 5,5 M<span class="text-stone-400 font-normal text-xs">/bulan</span></p>
+                            <button class="text-xs bg-emerald-50 hover:bg-emerald-100 text-emerald-700 font-semibold px-3 py-1.5 rounded-full transition-colors">Details</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 6 -->
+                <div class="bg-white rounded-2xl border border-stone-100 shadow-sm hover:shadow-md transition-shadow overflow-hidden group cursor-pointer">
+                    <div class="bg-gradient-to-br from-rose-100 to-pink-100 h-44 flex items-center justify-center text-7xl group-hover:scale-105 transition-transform duration-300">
+                        🏝️
+                    </div>
+                    <div class="p-5">
+                        <div class="flex items-center justify-between mb-1">
+                            <span class="text-xs bg-rose-100 text-rose-700 font-semibold px-2 py-0.5 rounded-full">Villa</span>
+                            <span class="text-xs text-stone-400">Lombok</span>
+                        </div>
+                        <h3 class="font-bold text-stone-800 mt-2 text-lg">Villa Pantai Senggigi</h3>
+                        <p class="text-stone-500 text-sm mt-1">Jl. Raya Senggigi, Lombok Barat</p>
+                        <div class="flex gap-4 mt-3 text-xs text-stone-500">
+                            <span>🛏 5 Beds</span>
+                            <span>🚿 4 Baths</span>
+                            <span>📐 450 m²</span>
+                        </div>
+                        <div class="flex items-center justify-between mt-4 pt-4 border-t border-stone-100">
+                            <p class="text-emerald-700 font-black text-lg">Rp 15 M<span class="text-stone-400 font-normal text-xs">/bulan</span></p>
+                            <button class="text-xs bg-emerald-50 hover:bg-emerald-100 text-emerald-700 font-semibold px-3 py-1.5 rounded-full transition-colors">Details</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Regions -->
+    <section id="regions" class="py-20 px-6 bg-white border-y border-stone-100">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-10">
+                <p class="text-emerald-600 text-xs font-bold tracking-widest uppercase mb-1">Browse by Location</p>
+                <h2 class="text-3xl font-black text-stone-800">Top Regions</h2>
+            </div>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <div class="group bg-gradient-to-br from-emerald-50 to-teal-50 hover:from-emerald-100 hover:to-teal-100 border border-emerald-100 rounded-2xl p-5 text-center cursor-pointer transition-all hover:-translate-y-1">
+                    <div class="text-4xl mb-2">🌺</div>
+                    <h4 class="font-bold text-stone-800">Bali</h4>
+                    <p class="text-stone-500 text-xs mt-1">2,340 listings</p>
+                </div>
+                <div class="group bg-gradient-to-br from-sky-50 to-blue-50 hover:from-sky-100 hover:to-blue-100 border border-sky-100 rounded-2xl p-5 text-center cursor-pointer transition-all hover:-translate-y-1">
+                    <div class="text-4xl mb-2">🏙️</div>
+                    <h4 class="font-bold text-stone-800">Jakarta</h4>
+                    <p class="text-stone-500 text-xs mt-1">4,120 listings</p>
+                </div>
+                <div class="group bg-gradient-to-br from-amber-50 to-yellow-50 hover:from-amber-100 hover:to-yellow-100 border border-amber-100 rounded-2xl p-5 text-center cursor-pointer transition-all hover:-translate-y-1">
+                    <div class="text-4xl mb-2">🎭</div>
+                    <h4 class="font-bold text-stone-800">Yogyakarta</h4>
+                    <p class="text-stone-500 text-xs mt-1">980 listings</p>
+                </div>
+                <div class="group bg-gradient-to-br from-green-50 to-lime-50 hover:from-green-100 hover:to-lime-100 border border-green-100 rounded-2xl p-5 text-center cursor-pointer transition-all hover:-translate-y-1">
+                    <div class="text-4xl mb-2">🌿</div>
+                    <h4 class="font-bold text-stone-800">Bandung</h4>
+                    <p class="text-stone-500 text-xs mt-1">1,560 listings</p>
+                </div>
+                <div class="group bg-gradient-to-br from-violet-50 to-purple-50 hover:from-violet-100 hover:to-purple-100 border border-violet-100 rounded-2xl p-5 text-center cursor-pointer transition-all hover:-translate-y-1">
+                    <div class="text-4xl mb-2">⚓</div>
+                    <h4 class="font-bold text-stone-800">Surabaya</h4>
+                    <p class="text-stone-500 text-xs mt-1">1,890 listings</p>
+                </div>
+                <div class="group bg-gradient-to-br from-rose-50 to-pink-50 hover:from-rose-100 hover:to-pink-100 border border-rose-100 rounded-2xl p-5 text-center cursor-pointer transition-all hover:-translate-y-1">
+                    <div class="text-4xl mb-2">🏝️</div>
+                    <h4 class="font-bold text-stone-800">Lombok</h4>
+                    <p class="text-stone-500 text-xs mt-1">620 listings</p>
+                </div>
+                <div class="group bg-gradient-to-br from-orange-50 to-red-50 hover:from-orange-100 hover:to-red-100 border border-orange-100 rounded-2xl p-5 text-center cursor-pointer transition-all hover:-translate-y-1">
+                    <div class="text-4xl mb-2">🌋</div>
+                    <h4 class="font-bold text-stone-800">Makassar</h4>
+                    <p class="text-stone-500 text-xs mt-1">430 listings</p>
+                </div>
+                <div class="group bg-gradient-to-br from-cyan-50 to-teal-50 hover:from-cyan-100 hover:to-teal-100 border border-cyan-100 rounded-2xl p-5 text-center cursor-pointer transition-all hover:-translate-y-1">
+                    <div class="text-4xl mb-2">🌊</div>
+                    <h4 class="font-bold text-stone-800">Medan</h4>
+                    <p class="text-stone-500 text-xs mt-1">760 listings</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- House Types -->
+    <section id="types" class="py-20 px-6">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-10">
+                <p class="text-emerald-600 text-xs font-bold tracking-widest uppercase mb-1">Categories</p>
+                <h2 class="text-3xl font-black text-stone-800">Types of Housing</h2>
+            </div>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <div class="bg-white border border-stone-100 rounded-2xl p-6 text-center hover:border-emerald-200 hover:shadow-sm transition-all cursor-pointer">
+                    <div class="text-5xl mb-3">🏡</div>
+                    <h4 class="font-bold text-stone-800">Rumah Tapak</h4>
+                    <p class="text-stone-400 text-xs mt-1">5,200 available</p>
+                </div>
+                <div class="bg-white border border-stone-100 rounded-2xl p-6 text-center hover:border-emerald-200 hover:shadow-sm transition-all cursor-pointer">
+                    <div class="text-5xl mb-3">🏢</div>
+                    <h4 class="font-bold text-stone-800">Apartemen</h4>
+                    <p class="text-stone-400 text-xs mt-1">3,800 available</p>
+                </div>
+                <div class="bg-white border border-stone-100 rounded-2xl p-6 text-center hover:border-emerald-200 hover:shadow-sm transition-all cursor-pointer">
+                    <div class="text-5xl mb-3">🏖️</div>
+                    <h4 class="font-bold text-stone-800">Villa</h4>
+                    <p class="text-stone-400 text-xs mt-1">1,400 available</p>
+                </div>
+                <div class="bg-white border border-stone-100 rounded-2xl p-6 text-center hover:border-emerald-200 hover:shadow-sm transition-all cursor-pointer">
+                    <div class="text-5xl mb-3">🏘️</div>
+                    <h4 class="font-bold text-stone-800">Perumahan</h4>
+                    <p class="text-stone-400 text-xs mt-1">2,000 available</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="py-20 px-6 bg-gradient-to-br from-emerald-600 to-teal-600">
+        <div class="max-w-2xl mx-auto text-center text-white">
+            <div class="text-5xl mb-4">🏠</div>
+            <h2 class="text-4xl font-black mb-3">Ready to find your home?</h2>
+            <p class="text-emerald-100 mb-8">Thousands of listings across Indonesia, updated daily. Your dream home is closer than you think.</p>
+            <button class="bg-white text-emerald-700 font-bold px-8 py-3 rounded-full hover:bg-emerald-50 transition-colors shadow-lg">
+                Browse All Listings →
+            </button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-stone-900 text-stone-400 py-10 px-6">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4">
+            <div class="flex items-center gap-2">
+                <span class="text-xl">🏡</span>
+                <span class="font-bold text-white">Rumah<span class="text-emerald-400">ID</span></span>
+            </div>
+            <p class="text-sm">© 2026 RumahID. Dibuat dengan ❤️ untuk Indonesia.</p>
+            <div class="flex gap-6 text-sm">
+                <a href="#" class="hover:text-white transition-colors">Tentang Kami</a>
+                <a href="#" class="hover:text-white transition-colors">Kontak</a>
+                <a href="#" class="hover:text-white transition-colors">Karir</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
